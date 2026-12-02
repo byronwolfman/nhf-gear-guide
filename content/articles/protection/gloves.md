@@ -29,7 +29,7 @@ Although some fencers use these for longsword, it is strongly discouraged, as th
 
 These are medium-light gloves and one of the best choices for a baskethilted broadsword. That's because the basket is providing near impervious hand protection from cuts, and the glove is only there to protect you from a freak thrust or a cut to the forearm where your forearm guards should overlap. Broadsword baskets will chew these gloves up over time, but that's ok, because they're cheap compared to many of the other options here. Tournament organizers generally allow these gloves for use with broadswords.
 
-You can get these [from North Armoury](https://northarmoury.ca/sf-kevlar-gloves/), [from Swordshop](https://www.swordshop.ca/product/SF-HEMA-Kevlar-Gloves-with-Fingertip-Protectors/58), or [directly from Supfen](https://www.supfen.com/product/gloves/glv1102.html).
+You can get these [from North Armoury](https://www.northarmoury.ca/products/sf-kevlar-gloves), [from Swordshop](https://www.swordshop.ca/product/SF-HEMA-Kevlar-Gloves-with-Fingertip-Protectors/58), or [directly from Supfen](https://www.supfen.com/product/gloves/glv1102.html).
 
 These gloves are not recommended for sabre users as they are too soft to provide adequate protection at higher intensities. These gloves are completely unsuitable for fencing with longsword.
 
@@ -39,7 +39,7 @@ Sometimes called "Thokk Offs," these gloves offer almost as good protection as t
 
 You can get the "v2" from [Swordshop](https://www.swordshop.ca/product/Supfen-Impact-Resistant-Gloves-2.0/104) or [Supfen directly](https://www.supfen.com/product/gloves/hfg0706.html).
 
-You can get the "v3" from [North Armoury](https://northarmoury.ca/hema-impact-resistant-gloves-pro-dyneema/), [Swordshop](https://www.swordshop.ca/product/supfen-impact-resistant-gloves-3-0/126), or [Supfen directly](https://www.supfen.com/product/gloves/hfg0708.html).
+You can get the "v3" from [North Armoury](https://www.northarmoury.ca/products/hema-impact-resistant-gloves-pro-dyneema), [Swordshop](https://www.swordshop.ca/product/supfen-impact-resistant-gloves-3-0/126), or [Supfen directly](https://www.supfen.com/product/gloves/hfg0708.html).
 
 Impact Resistant Gloves are suitable for use with sabre but not longsword. They typically do not fit inside a broadsword's baskethilt.
 
@@ -61,7 +61,7 @@ Black Princes are generally allowed in tournaments for use with sabre. Due to th
 
 Gabriels get all the glory, but Supfen 2.0 Clamshells get the job done. These are the workhorse of the longsword world: they offer great protection for a comparatively good price, break in quickly, and are carried by practically every distributor. They are accepted at local tournaments for longsword.
 
-You can get Supfen 2.0 Clamshells from [North Armoury](https://northarmoury.ca/na-clamshell-gloves-2-0/), [Swordshop](https://www.swordshop.ca/product/Supfen-Clamshell-2.0/77), or directly from [Supfen](https://www.supfen.com/product/gloves/hfg0705.html).
+You can get Supfen 2.0 Clamshells from [North Armoury](https://www.northarmoury.ca/products/na-clamshell-gloves-2-0), [Swordshop](https://www.swordshop.ca/product/Supfen-Clamshell-2.0/77), or directly from [Supfen](https://www.supfen.com/product/gloves/hfg0705.html).
 
 ### SPES Lobsters
 

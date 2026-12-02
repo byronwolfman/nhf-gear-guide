@@ -41,4 +41,4 @@ MAC sells a fairly premium set of [shoulder protectors](https://www.mac-armour.c
 
 ### North Armoury
 
-North Armoury has a new [whitelabel shoulder guard](https://northarmoury.ca/na-hema-shoulder-guard/) that articulates well while providing better coverage than the SPES PRO Set. These require arming straps, and because they are held together with elastic paracord, you should definitely have some spare material for repairs.
+North Armoury has a new [whitelabel shoulder guard](https://www.northarmoury.ca/products/na-hema-shoulder-guard) that articulates well while providing better coverage than the SPES PRO Set. These require arming straps, and because they are held together with elastic paracord, you should definitely have some spare material for repairs.

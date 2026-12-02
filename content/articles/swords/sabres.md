@@ -47,6 +47,6 @@ This sabre is tournament legal with local organizers and would be considered to 
 
 ## WuWu | via 🇨🇦
 
-The WuWu Dueling Sabre is a good economy sword that's fun to swing around. It has undergone at least one minor redesign to the extent that its weight has changed, so its best to ask the vendor about its weight before ordering (they seem to be in the range of 710-730g right now). It can be ordered through [North Armoury](https://northarmoury.ca/dueling-sabre/) and [HCA](https://www.historicalcombatarmory.com/product-page/sabre-1).
+The WuWu Dueling Sabre is a good economy sword that's fun to swing around. It has undergone at least one minor redesign to the extent that its weight has changed, so its best to ask the vendor about its weight before ordering (they seem to be in the range of 710-730g right now). It can be ordered through [North Armoury](https://www.northarmoury.ca/products/dueling-sabre) and [HCA](https://www.historicalcombatarmory.com/product-page/sabre-1).
 
 These are tournament legal with local organizers. The blade would be considered a partial curve.

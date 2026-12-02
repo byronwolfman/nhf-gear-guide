@@ -17,7 +17,7 @@ The distinction isn't always clear (some protectors have multiple rigid but inde
 
 ### North Armoury/HCA
 
-North Armoury sells the [Rattlesnake Pro](https://northarmoury.ca/rattlesnake-pro-overlay/). This overlay has a **rigid** back of head protector. HCA sells the [Rattlesnake Regular and Plus](https://www.historicalcombatarmory.com/product-page/backhead-armor) variants which are also rigid protectors.
+North Armoury sells the [Rattlesnake Pro](https://www.northarmoury.ca/products/rattlesnake-pro-overlay). This overlay has a **rigid** back of head protector. HCA sells the [Rattlesnake Regular and Plus](https://www.historicalcombatarmory.com/product-page/backhead-armor) variants which are also rigid protectors.
 
 ### Swordshop
 
