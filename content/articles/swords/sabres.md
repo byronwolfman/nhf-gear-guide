@@ -7,11 +7,13 @@ weight: 4
 
 This will be sectioned out alphabetically by seller. It isn't a list of every single sabre and seller, but rather a curated short list of sabres that someone at our club has handled and liked. Think of it as a starting point, and as you gain experience, you can try opening every link in the big [seller's list](/articles/overview/where-to-buy/) and see what strikes your fancy.
 
-## Arm Street | 🇺🇸
+## HF Armory | 🇺🇦
 
-If you want to tinker with your sabre's performance, Arm Street has a couple of interesting sabres like the [Podium](https://armstreet.com/store/armoury/armstreet-podium-tournament-saber-hema-weapons) and [One Standard](https://armstreet.com/store/armoury/armstreet-one-standard-saber-hema-weapon). The idea is that you can swap out your sabre's guard or handle to change its weight or balance, all without having to go out and buy a whole new sabre. The blade itself is made by HF Armory.
+HF Armory's sabre takes after the rest of its product line: robust and reasonably priced. This sabre has a particularly massive bell guard. It has the feel of a middleweight sabre that works well with historical techniques. These should always be ordered with the "flexible" blade.
 
-These could be tournament legal or not depending on what modifications are in play. The blade would be considered a partial curve.
+These can be ordered either [directly from HFA](https://hf-armory.com/en/shop/weapons/sabers/sabre/) or [from Swordshop](https://www.swordshop.ca/product/hf-armoury-sabre/CJU6YA7TCZDN5MESMKG2GRHQ) when in stock.
+
+HFA sabres are tournament legal with local organizations.
 
 ## Krieger | 🇵🇱
 
@@ -47,6 +49,6 @@ This sabre is tournament legal with local organizers and would be considered to 
 
 ## WuWu | via 🇨🇦
 
-The WuWu Dueling Sabre is a good economy sword that's fun to swing around. It has undergone at least one minor redesign to the extent that its weight has changed, so its best to ask the vendor about its weight before ordering (they seem to be in the range of 710-730g right now). It can be ordered through [North Armoury](https://northarmoury.ca/dueling-sabre/) and [HCA](https://www.historicalcombatarmory.com/product-page/sabre-1).
+The WuWu Dueling Sabre is a good economy sword that's fun to swing around. It has undergone at least one minor redesign to the extent that its weight has changed, so its best to ask the vendor about its weight before ordering (they seem to be in the range of 710-730g right now). It can be ordered through [North Armoury](https://www.northarmoury.ca/products/dueling-sabre) and [HCA](https://www.historicalcombatarmory.com/product-page/sabre-1).
 
 These are tournament legal with local organizers. The blade would be considered a partial curve.

@@ -25,7 +25,7 @@ A third option is a brigandine, detailed below.
 
 ### Men's Chest Protectors
 
-For men or fencers with fairly flat chests, a basic chest protector may be sufficient. You can get [this one from North Armoury](https://northarmoury.ca/protective-gear/chest/) or [this one from Swordshop](https://www.swordshop.ca/product/Mens-Chest-Protector/47).
+For men or fencers with fairly flat chests, a basic chest protector may be sufficient. You can get [this one from North Armoury](https://www.northarmoury.ca/products/na-hema-chest-protector) or [this one from Swordshop](https://www.swordshop.ca/product/Mens-Chest-Protector/47).
 
 If you happen to be ordering from HF Armory and need a chest protector, [they've got one too](https://hf-armory.com/en/shop/protectors/chest-protection/mens-chest-protector/?alg_currency=EUR) that you can easily add to an order, as well as a [larger variant](https://hf-armory.com/en/shop/protectors/chest-protection/chest-protector-black-knight/?alg_currency=EUR) with more comprehensive coverage.
 

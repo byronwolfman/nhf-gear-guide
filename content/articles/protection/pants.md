@@ -41,4 +41,4 @@ SPES pants are made to order and can take 3-4 months for production and shipping
 
 ### Distributor Options
 
-If you don't need custom sizing, you can sometimes find Supfen pants in stock in [North Armoury Leg Protection](https://northarmoury.ca/knee-leg-guards/) and [Swordshop Leg Protection](https://www.swordshop.ca/shop/leg-protection/10).
+If you don't need custom sizing, you can sometimes find Supfen pants in stock in [North Armoury Leg Protection](https://www.northarmoury.ca/collections/leg-knee-protection) and [Swordshop Leg Protection](https://www.swordshop.ca/shop/leg-protection/10).

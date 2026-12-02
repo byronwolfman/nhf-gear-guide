@@ -17,7 +17,7 @@ If you're not attending a tournament and just want a basic mask, these can do th
 
 Basic/economy recommendations:
 
-* [North Armoury Economy Mask](https://northarmoury.ca/north-armoury-economy-mask-350n/)
+* [North Armoury Economy Mask](https://www.northarmoury.ca/products/north-armoury-economy-mask-350n)
 * [Imex HEMA Mask](https://imexsport.ca/collections/hema/products/imex-350n-hema-mask) (not recommended for longsword)
 * [Swordshop Basic HEMA Mask](https://www.swordshop.ca/product/basic-hema-mask/2)
 
@@ -28,7 +28,7 @@ If you're going to attend tournaments, you should consider one of these masks. S
 1600N masks can be up to twice as expensive as their basic counterparts, so if you won't be attending tournaments and you spar at a lighter intensity, you might consider a basic one instead. Some 1600N masks:
 
 * [HFA 1600 mask](https://hf-armory.com/en/shop/protectors/head-protection/hema-tournament-1600n-mask/?alg_currency=EUR)
-* [North Armoury 1600N mask](https://northarmoury.ca/north-armoury-stainless-steel-mask-1600n/)
+* [North Armoury 1600N mask](https://www.northarmoury.ca/products/north-armoury-stainless-steel-mask-1600n)
 * [Swordshop 1600N mask](https://www.swordshop.ca/product/stainless-steel-hema-mask/49)
 
 ## Wukusi Cobra

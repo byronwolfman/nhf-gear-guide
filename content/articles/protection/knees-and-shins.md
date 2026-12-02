@@ -25,7 +25,7 @@ The second-most-common knee and shin guards you'll see at clubs and tournaments 
 
 ### North Armoury and HCA
 
-There's an interesting whitelabel shin and knee protector available [from North Armoury](https://northarmoury.ca/na-hema-shin-and-knee-guard/) or [from HCA](https://www.historicalcombatarmory.com/product-page/knees-and-shins). These offer full shin protection, overlapping protection on the knee, and no gap at the top of the kneecap. They are also fairly lightweight compared to other purpose-made HEMA shin protectors.
+There's an interesting whitelabel shin and knee protector available [from North Armoury](https://www.northarmoury.ca/products/na-hema-shin-and-knee-guard) or [from HCA](https://www.historicalcombatarmory.com/product-page/knees-and-shins). These offer full shin protection, overlapping protection on the knee, and no gap at the top of the kneecap. They are also fairly lightweight compared to other purpose-made HEMA shin protectors.
 
 If you're unsure which knee and shin protectors to get, just get these ones. The protectors are held together with elastic paracord, so you should pick up a few extra feet from Fabricland and a pair of scissors in case emergency repairs are needed.
 
