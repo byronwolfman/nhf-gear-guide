@@ -30,7 +30,6 @@ Below is a non-exhaustive list of OEMs and distributors that are broadly conside
 
 |Name|Location|Notes|
 |-|-|-|
-[Esker Forge](https://eskerforge.com/) | 🇨🇦 | OEM longsword maker (production currently paused). These are very good and very fun if you have the opportunity to pick one up second-hand.
 [Historical Combat Armory](https://www.historicalcombatarmory.com/) | 🇨🇦 | Distributor in Montreal, Québec. The owners are active in the scene.
 [North Armoury](https://northarmoury.ca/) | 🇨🇦 | Distributor in Toronto, Ontario. NA sometimes shows up to big events, which can be a good opportunity to try out stock and talk with the owners.
 [Plasticsmith Armoury](https://plasticsmitharmoury.com/) | 🇨🇦 | OEM maker of protective equipment.

@@ -13,12 +13,6 @@ This doesn't really belong on a beginner's guide, but it's here because you're e
 
 Aureus swords are tournament legal.
 
-## Esker Forge | 🇨🇦
-
-The Esker Forge [Standard](https://eskerforge.com/product/the-standard/) is no longer available, though if you're lucky you might find someone willing to sell you one second-hand. The Standard is a sword that cheats the laws of physics by using better physics. It is light and fast while offering the bind presence of a heavier sword. It is kinder both to you and your opponent. While there is no perfect sword, this may as well be the next best thing, especially for beginners.
-
-The Standard is tournament legal, and considered light-weight according to the club's definitions.
-
 ## HF Armory | 🇺🇦
 
 The HF Armory feder is a solid economy sword. Inexpensive without being cheap, and no-frills so you don't have to agonize over options. Sure, the Sigis of the world will catch eyes, but this sword wins tournaments too. You have your pick of the [Classic](https://hf-armory.com/en/product/hfarmory-federschwert-en/) or [Light](https://hf-armory.com/en/product/hfarmory-federschwert-light-en/). By our club's definition, the Classic is at the upper range of a medium-weight longsword, and the Light is at the upper range of a light-weight longsword.

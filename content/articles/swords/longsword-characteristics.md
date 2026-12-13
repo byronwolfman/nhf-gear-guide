@@ -9,7 +9,7 @@ weight: 5
 ---
 # Longsword Characteristics
 
-The meta in Southern Ontario tends towards quick and agile feders (more on what a "feder" is in a moment). Longswords come in a wide variety of weights and sizes, in most cases this will directly affect their performance, with the notable exception of Esker Forge longswords. Even then, there is no one sword that is clearly better or worse than all the others. Your fencing style, size, and athleticism will ultimately determine the best longsword for you.
+The meta in Southern Ontario tends towards quick and agile feders (more on what a "feder" is in a moment). Longswords come in a wide variety of weights and sizes, in most cases this will directly affect their performance. There is no one sword that is clearly better or worse than all the others, so your fencing style, size, and athleticism will ultimately determine the best longsword for you.
 
 What this all means for you:
 
@@ -29,7 +29,7 @@ Don't agonize too much over the exact length. Try some longswords, see what work
 
 ## Weight
 
-Even a heavy longsword can move pretty fast on a first intention. Lighter longswords can change directions faster which can be useful after initial contact. Heavy longswords on the other hand tend to be associated with stronger binds, owing to there being more material in the blade. [Esker Forge would disagree](https://eskerforge.com/principles-of-sword-design/) because their swords bind through carefully tuned physics rather than mass alone, but their swords are (so far) exceptional.
+Even a heavy longsword can move pretty fast on a first intention. Lighter longswords can change directions faster which can be useful after initial contact. Heavy longswords on the other hand tend to be associated with stronger binds, owing to there being more material in the blade.
 
 Our club considers "light" longswords to be in the **1250-1400g** range. These are fun and you can get in a lot of reps. When striking into opposition, a lighter longsword will usually have less presence than a heavier one.
 
