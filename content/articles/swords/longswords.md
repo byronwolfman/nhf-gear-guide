@@ -21,7 +21,7 @@ The Standard is tournament legal, and considered light-weight according to the c
 
 ## HF Armory | 🇺🇦
 
-The HF Armory feder is a solid economy sword. Inexpensive without being cheap, and no-frills so you don't have to agonize over options. Sure, the Sigis of the world will catch eyes, but this sword wins tournaments too. You have your pick of the [Classic](https://hf-armory.com/en/shop/weapon/long-swords/federschvert-classic/?alg_currency=EUR) or [Light](https://hf-armory.com/en/shop/weapon/long-swords/federschwert-slassic-light/?alg_currency=EUR). By our club's definition, the Classic is at the upper range of a medium-weight longsword, and the Light is at the upper range of a light-weight longsword.
+The HF Armory feder is a solid economy sword. Inexpensive without being cheap, and no-frills so you don't have to agonize over options. Sure, the Sigis of the world will catch eyes, but this sword wins tournaments too. You have your pick of the [Classic](https://hf-armory.com/en/product/hfarmory-federschwert-en/) or [Light](https://hf-armory.com/en/product/hfarmory-federschwert-light-en/). By our club's definition, the Classic is at the upper range of a medium-weight longsword, and the Light is at the upper range of a light-weight longsword.
 
 Both are tournament legal.
 
