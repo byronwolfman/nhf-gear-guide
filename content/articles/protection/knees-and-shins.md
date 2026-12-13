@@ -31,7 +31,7 @@ If you're unsure which knee and shin protectors to get, just get these ones. The
 
 ### HF Armory
 
-HF Armory makes a pair of [greaves](https://hf-armory.com/en/shop/protectors/chest-protection/greaves-protection-black-knight/) particularly well-suited to taller fencers. The graves can be paired with [HFA's knee protectors](https://hf-armory.com/en/shop/protectors/chest-protection/knee-protection-black-knight/).
+HF Armory makes a pair of [greaves](https://hf-armory.com/en/product/hfarmory-black-knight-greaves-protection-en/) particularly well-suited to taller fencers. The greaves can be paired with [HFA's knee protectors](https://hf-armory.com/en/product/hfarmory-black-knight-knees-protection-en/).
 
 ### Plasticsmith Armoury
 

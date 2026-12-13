@@ -53,7 +53,7 @@ For all their versatility, Gabriels do not fit in a broadsword's baskethilt.
 
 Black Princes are a premium quality glove with a few interesting quirks. They are smaller than many other hardshell five finger gloves, allowing them to fit inside smaller cups like the Sigi Sabre PRO. The gloves' resting position is a handshake grip, meaning you don't have to fight them to keep your grip closed when fencing. Be aware that these come in limited sizes; there's an "M/L" which is somewhere in between, and an XL for larger hands. If you're not sure which size is best for you, check in the Discord to see who has a pair you might be able to try on.
 
-Black Prince gloves can be ordered [directly from HF Armory](https://hf-armory.com/en/shoppp/protectors/hand-protection/hema-gloves-black-prince/).
+Black Prince gloves can be ordered [directly from HF Armory](https://hf-armory.com/en/product/hfarmory-black-prince-fencing-gloves-en/).
 
 Black Princes are generally allowed in tournaments for use with sabre. Due to the plastics being thinner, they must never be used in longsword. The M/L version of these gloves will trick you into thinking they can fit inside a broadsword's baskethilt, but you should not attempt this as the plastics can catch on the basket and break.
 
@@ -71,4 +71,4 @@ SPES Heavies are accepted at local tournaments for longsword use.
 
 ### HF Armory Black Knight
 
-[Black Knight gloves](https://hf-armory.com/en/shop/protectors/hand-protection/fencing-gloves-black-knight/?alg_currency=EUR) bear a striking resemblance to the Supfen 2.0 Clamshells, likely because the latter was "inspired" by the Black Knight gloves. These mittens are accepted at local tournaments for longsword.
+[Black Knight gloves](https://hf-armory.com/en/product/hfarmory-black-knight-fencing-gloves-en/) bear a striking resemblance to the Supfen 2.0 Clamshells, likely because the latter was "inspired" by the Black Knight gloves. These mittens are accepted at local tournaments for longsword.

@@ -11,7 +11,7 @@ This will be sectioned out alphabetically by seller. It isn't a list of every si
 
 HF Armory's sabre takes after the rest of its product line: robust and reasonably priced. This sabre has a particularly massive bell guard. It has the feel of a middleweight sabre that works well with historical techniques. These should always be ordered with the "flexible" blade.
 
-These can be ordered either [directly from HFA](https://hf-armory.com/en/shop/weapons/sabers/sabre/) or [from Swordshop](https://www.swordshop.ca/product/hf-armoury-sabre/CJU6YA7TCZDN5MESMKG2GRHQ) when in stock.
+These can be ordered either [directly from HFA](https://hf-armory.com/en/product/hfarmory-sabre-en/) or [from Swordshop](https://www.swordshop.ca/product/hf-armoury-sabre/CJU6YA7TCZDN5MESMKG2GRHQ) when in stock.
 
 HFA sabres are tournament legal with local organizations.
 
