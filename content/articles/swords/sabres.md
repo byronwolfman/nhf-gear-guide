@@ -23,7 +23,7 @@ These are tournament legal with local organizers.
 
 ## Regenyei Armory | 🇭🇺
 
-It's physically impossible for fencers to talk about Regenyei sabres without bringing up the fact that their _old_ sabres are considered crowbars. They have all undergone a drastic redesign and are now considered one of the best sabres available in terms of safety, performance, and price.
+It's physically impossible for fencers to talk about Regenyei sabres without bringing up the fact that their _old_ sabres are considered crowbars. They have all since undergone a drastic redesign and are now considered one of the best sabres available in terms of safety, performance, and price.
 
 Cupped regenyei sabres come in three versions: the [Tournament](https://regenyei.com/product/torunament-saber/), the [Light](https://regenyei.com/product/light-saber/), and the [Duelist](https://regenyei.com/product/duelist-saber/). The Tournament and Light are tournament legal with local organizers (though it's a close thing with the Light if its weight varies more than advertised) whereas the Duelist is not.
 
