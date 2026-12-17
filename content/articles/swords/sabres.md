@@ -17,7 +17,7 @@ HFA sabres are tournament legal with local organizations.
 
 ## Krieger | 🇵🇱
 
-The [Krieger S6](https://kriegerweapons.com/products/hema/s6-hema-sabre/) is an underrated full-curve sabre. Not as flashy as other options, it nevertheless has good presence and balance as a middleweight sabre. Although the grip's texture can feel a bit strange on a bare hand, it this same texture keeps it from slipping when in a gloved hand.
+The [Krieger S6](https://kriegerweapons.com/products/hema/s6-hema-sabre/) is an underrated full-curve sabre. Not as flashy as other options, it nevertheless has good presence and balance as a middleweight sabre. Although the grip's texture can feel a bit strange in a bare hand, this texture helps keeps it from slipping when in a gloved hand.
 
 These are tournament legal with local organizers.
 
